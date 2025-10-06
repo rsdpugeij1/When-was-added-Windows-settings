@@ -1,0 +1,61 @@
+{
+    "initial_release": "2012-08-01",
+    "versions": [
+        {
+            "os": "Windows 8",
+            "year": 2012,
+            "notes": "Introduced as PC Settings"
+        },
+        {
+            "os": "Windows 8.1",
+            "year": 2013,
+            "notes": "Expanded functionality"
+        },
+        {
+            "os": "Windows 10",
+            "year": 2015,
+            "notes": "Renamed to Settings, major redesign"
+        },
+        {
+            "os": "Windows 11",
+            "year": 2021,
+            "notes": "Fluent Design overhaul"
+        },
+        {
+            "os": "Windows 11 24H2",
+            "year": 2024,
+            "notes": "AI-powered search added"
+        },
+        {
+            "os": "Windows 11 25H2",
+            "year": 2025,
+            "notes": "Advanced recovery and Copilot integration"
+        }
+    ],
+    "milestones": [
+        {
+            "year": 2012,
+            "event": "Settings app introduced"
+        },
+        {
+            "year": 2013,
+            "event": "Settings expanded in Windows 8.1"
+        },
+        {
+            "year": 2015,
+            "event": "Settings becomes main hub in Windows 10"
+        },
+        {
+            "year": 2021,
+            "event": "Windows 11 redesign with Fluent Design"
+        },
+        {
+            "year": 2024,
+            "event": "AI-powered search added"
+        },
+        {
+            "year": 2025,
+            "event": "Copilot integration and advanced recovery"
+        }
+    ]
+}
